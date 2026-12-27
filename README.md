@@ -2,19 +2,17 @@
 
 <h1 align="center">CeVe Pass</h1>
 <p align="center"><b>Gestor de contraseñas cifrado y 100 % local para Windows y Android</b><br>
-Gratis · Sin cuentas · Sin internet · Hecho por <a href="https://alejandroceve.com">alejandroceve.com</a></p>
+Gratis · Sin cuentas · Sin nube · Hecho por <a href="https://alejandroceve.com">alejandroceve.com</a></p>
 
 <p align="center"><a href="https://github.com/Al0l0/CeVePass-App/releases"><b>⬇️ Descargar</b></a></p>
 
 <p align="center"><img src="capturas/medianoche.png" alt="CeVe Pass en Windows con el tema Medianoche" width="900"></p>
 
-> [!WARNING]
-> **Versión beta.** Todavía no se ha probado a fondo en celulares reales. Pruébala primero con datos de ejemplo y conserva siempre una copia de tu archivo `.vault`.
-
 ## Funciones
 
 - 🔒 **Todo cifrado en tu equipo:** AES-256-GCM, con clave derivada por PBKDF2-SHA256 (600 000 iteraciones).
-- 📴 **Sin conexión:** la app no se conecta a internet ni recopila datos. En Android ni siquiera pide el permiso de internet.
+- 📴 **Tus datos no salen de tu equipo:** funciona sin conexión y no recopila datos. Internet solo se usa para preguntar a GitHub si hay una versión nueva, y se puede apagar en Ajustes.
+- 🔄 **Avisa cuando hay versión nueva:** lo revisa una vez al día y te ofrece la descarga.
 - 🎲 **Generador:** contraseñas de 8 a 64 caracteres o frases fáciles de recordar, y las guarda directo en la bóveda.
 - 🩺 **Auditoría:** detecta contraseñas débiles, repetidas o con más de un año.
 - 🕘 **Copias automáticas:** conserva las últimas 15 versiones cifradas, listas para restaurar.
@@ -40,6 +38,8 @@ Gratis · Sin cuentas · Sin internet · Hecho por <a href="https://alejandrocev
 | `CeVePass-…-Android.apk` | Android 7 o posterior |
 
 Windows y Android pueden avisar «editor desconocido», porque la app no viene de una tienda. Descárgala solo desde esta página; cada versión publica las sumas SHA-256 de sus archivos.
+
+**Para actualizar**, instala la versión nueva encima, sin desinstalar la anterior. Desde la 1.1.0 la app avisa sola; si tienes la 1.0.2, actualiza una vez a mano.
 
 ## Pasar la bóveda entre PC y celular
 
